@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this pipeline or manuscript, please cite it as below."
+title: "Multi-Omics Prioritization and Cross-Cohort Proteomic Validation of Rational Combination Partners to Overcome KRAS-Inhibitor Resistance in Pancreatic Ductal Adenocarcinoma"
+authors:
+  - name: "PDAC Open-Data Analysis"
+version: "1.0.0"
+doi: "10.5281/zenodo.25578833"
+url: "https://doi.org/10.5281/zenodo.25578833"
+date-released: 2026-12-23
+license: MIT
